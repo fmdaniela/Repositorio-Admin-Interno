@@ -1,0 +1,15 @@
+export const ADMINISTRATIVO_ROUTES = {
+    dashboard: "/admin/dashboard",
+    perfil: "/admin/mi-perfil",
+    carreras: "/admin/carreras",
+    cicloslectivos: "/admin/ciclos-lectivos",
+    docentes: "/admin/docentes",
+    turnos: "/admin/turnos-examen",
+    mesas: "/admin/mesas-examen",
+    estudiantes: "/admin/estudiantes",
+    preinscriptos: "/admin/preinscriptos",
+    cooperadora: "/admin/cooperadora",
+    administrativos: "/admin/administrativos",
+    mabs: "/admin/mabs",
+    plandeestudios: "/admin/plan-estudios",
+};
